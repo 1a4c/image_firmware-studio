@@ -1,0 +1,6 @@
+{
+  "name": "Laplace Twin Studio",
+  "description": "Virtual STM32 Digital Twin, WebSerial, RTOS, MQTT Federation, DSL Runtime, and Real-Time Telemetry Workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
